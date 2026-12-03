@@ -1,7 +1,7 @@
 [readme_md.md](https://github.com/user-attachments/files/33814912/readme_md.md)
 # Projet de Modélisation Simplifiée de la Dérive de Glace
 
-Ce projet a été réalisé dans le cadre de mon stage de fin d'études par **Chloé Guenebaud**, encadrée par **Florian Le Guillou** au sein de l'entreprise **Datlas**. 
+Ce projet a été réalisé dans le cadre de mon stage de fin d'études, encadrée par **Florian Le Guillou** au sein de l'entreprise **Datlas**. 
 
 Il s'inscrit dans une démarche de modélisation simplifiée de la glace de mer (banquise), en étudiant les relations dynamiques entre la vitesse de dérive de la glace, le vent atmosphérique et les courants océaniques. Les données utilisées proviennent de la simulation numérique haute résolution **NANUK12** pour la glace et l'océan, et des réanalyses **ERA5** pour le vent.
 
